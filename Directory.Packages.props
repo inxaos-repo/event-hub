@@ -1,0 +1,28 @@
+<Project>
+  <!--
+    Centralized package version management.
+    Add package versions here; reference packages in .csproj without versions.
+    Phase 1 PR will populate these based on final dependency decisions.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ASP.NET 9 hosting (Phase 1) -->
+    <!-- <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="9.0.*" /> -->
+
+    <!-- EWS / Exchange (Phase 1) -->
+    <!-- <PackageVersion Include="Microsoft.Exchange.WebServices" Version="..." /> -->
+
+    <!-- Telegram Bot SDK (Phase 1) -->
+    <!-- <PackageVersion Include="Telegram.Bot" Version="..." /> -->
+
+    <!-- SQLite (Phase 1) -->
+    <!-- <PackageVersion Include="Microsoft.Data.Sqlite" Version="9.0.*" /> -->
+
+    <!-- Testing (Phase 1) -->
+    <!-- <PackageVersion Include="xunit" Version="2.9.*" /> -->
+    <!-- <PackageVersion Include="FluentAssertions" Version="7.*" /> -->
+  </ItemGroup>
+</Project>

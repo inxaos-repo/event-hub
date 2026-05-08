@@ -1,0 +1,20 @@
+name: event-hub CI
+
+# Phase 1 CI stub — real build, test, and Docker publish jobs land in Phase 1 PR.
+# See docs/architecture.md for planned CI structure.
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  stub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: event-hub Phase 1 CI stub
+        run: |
+          echo "event-hub Phase 1 CI stub"
+          echo "Real CI (build + test + Docker publish) lands in Phase 1 PR."
+          echo "See: https://wiki.k8s.inxaos.com/plans/event-hub"
